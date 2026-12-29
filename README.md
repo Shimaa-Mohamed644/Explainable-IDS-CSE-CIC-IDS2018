@@ -66,8 +66,7 @@ Running the complete notebook requires previously generated baseline models, pre
 The notebook also requires access to the relevant prepared dataset and the expected artifact directory structure. Therefore, the repository does not provide a fully standalone, end-to-end reproduction package.
 
 ## Authors
-- Ali Salah Ali
-- Shahd El-Khateeb Mohamed
 - Shimaa Mohamed Taha
-
+- Shahd El-Khateeb Mohamed
+- Ali Salah Ali
 Department of Information Technology, Faculty of Computers and Artificial Intelligence, Beni-Suef University, Egypt.
